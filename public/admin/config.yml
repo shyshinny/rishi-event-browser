@@ -1,7 +1,9 @@
 # Decap CMS 後台設定
 backend:
-  name: git-gateway
+  name: github
+  repo: shyshinny/rishi-event-browser
   branch: main
+  # 透過 Netlify 的 GitHub OAuth 登入（網站設定 › Access & security › OAuth）
 
 locale: zh_Hant
 site_url: /

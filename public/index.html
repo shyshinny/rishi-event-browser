@@ -26,14 +26,5 @@
 <div class="lb" id="lb"><img alt=""></div>
 
 <script src="/assets/app.js"></script>
-<script>
-  // 後台邀請信／重設密碼連結會帶 token 回到首頁，這裡負責轉去後台
-  if (/(invite|recovery|confirmation)_token|access_token/.test(location.hash)) {
-    var s = document.createElement("script");
-    s.src = "https://identity.netlify.com/v1/netlify-identity-widget.js";
-    s.onload = function () { netlifyIdentity.on("login", function () { location.href = "/admin/"; }); };
-    document.head.appendChild(s);
-  }
-</script>
 </body>
 </html>

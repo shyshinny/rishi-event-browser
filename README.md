@@ -3,7 +3,7 @@
 給加盟主瀏覽的活動參考網站（手機優先），部署在 Netlify，後台使用 Decap CMS。
 
 - 前台：`https://你的網址/`　任何人可看，不能修改
-- 後台：`https://你的網址/admin/`　只有被邀請的管理員能登入、新增與編輯活動
+- 後台：`https://你的網址/admin/`　用 GitHub 帳號登入，只有倉庫管理者能新增與編輯活動
 
 ## 資料放在哪裡
 
@@ -18,13 +18,15 @@
 
 ## 第一次上線步驟
 
-1. 這個資料夾推到 GitHub 私人倉庫（Claude 會代為建立）。
-2. Netlify → Add new site → Import from GitHub → 選這個倉庫，其餘設定沿用 `netlify.toml`。
-3. Netlify 網站設定 → Identity → Enable Identity。
-4. Identity → Registration 設為 **Invite only**（只有被邀請的人能登入後台）。
-5. Identity → Services → **Enable Git Gateway**。
-6. Identity → Invite users → 輸入自己的 Email，收信後點連結設定密碼。
-7. 到 `/admin/` 登入即可開始編輯。
+1. Netlify → Add new project → Import an existing project → GitHub → 選 `rishi-event-browser`，其餘沿用預設，按 Deploy。
+2. GitHub → Settings → Developer settings → OAuth Apps → New OAuth App
+   - Homepage URL：Netlify 給的網址
+   - Authorization callback URL：`https://api.netlify.com/auth/done`
+   - 建立後複製 Client ID，並產生一組 Client Secret。
+3. Netlify 專案 → Project configuration → Access & security → OAuth → Install provider → GitHub，貼上 Client ID 與 Secret。
+4. 到 `網址/admin/`，按「使用 GitHub 登入」即可編輯。
+
+只有對這個 GitHub 倉庫有寫入權限的人能登入後台。要讓同事也能編輯，到 GitHub 倉庫 Settings → Collaborators 邀請對方。
 
 ## 本機預覽
 
