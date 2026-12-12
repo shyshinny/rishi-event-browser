@@ -114,8 +114,8 @@
     const upd = () => {
       const t = mats.reduce((s, m, i) => s + (on[i] ? m.price * qtys[i] : 0), 0);
       const tot = $("#total"); if (tot) tot.textContent = "$" + t.toLocaleString();
-      const pick = mats.map((m, i) => (on[i] ? `・${m.name} x${qtys[i]}` : "")).filter(Boolean);
-      const text = `【加盟主活動詢問】${e.title}\n${pick.length ? "文宣：\n" + pick.join("\n") + `\n預估 $${t.toLocaleString()}\n` : ""}${location.origin}/?e=${encodeURIComponent(e.id)}`;
+      const pick = mats.map((m, i) => (on[i] ? `|| ${m.name} x${qtys[i]}` : "")).filter(Boolean);
+      const text = `【活動文宣需求】\n活動： ${e.title}\n需求數量：\n${pick.length ? pick.join("\n") : "（未勾選）"}\n\n報價預估__ $${t.toLocaleString()}\n\n活動網址：\n${location.origin}/?e=${e.id}`;
       $("[data-line]").href = "https://line.me/R/oaMessage/" + encodeURIComponent(LINE_OA) + "/?" + encodeURIComponent(text);
     };
     $("#mats")?.addEventListener("click", (ev) => {

@@ -92,7 +92,7 @@ collections:
             widget: list
             summary: "{{name}}　${{price}}"
             fields:
-              - { name: name, label: 名稱, widget: string }
+              - { name: name, label: 名稱, widget: string, hint: "改名稱時，已勾選這個項目的活動會對不到報價，需要到各活動重新勾選（或請工程人員批次更新）" }
               - { name: price, label: 單價, widget: number, value_type: int }
       - name: options
         label: 前台篩選按鈕
