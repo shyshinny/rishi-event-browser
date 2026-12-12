@@ -19,7 +19,7 @@ const events = readdirSync(join(root, dir))
       images: (e.images || []).filter((i) => i && i.url),
     };
   })
-  .sort((a, b) => (a.order ?? 9999) - (b.order ?? 9999) || String(b.date || "").localeCompare(String(a.date || "")));
+  .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")) || (a.order ?? 9999) - (b.order ?? 9999));
 
 const options = read("content/settings/options.json");
 const catalog = read("content/settings/catalog.json").items || [];

@@ -27,7 +27,6 @@ collections:
     sortable_fields: [title, status, date, order]
     view_filters:
       - { label: 常駐可用, field: status, pattern: 可日常運用活動 }
-      - { label: 總部活動, field: status, pattern: 總部活動 }
       - { label: 歷史文宣, field: status, pattern: 歷史文宣 }
       - { label: 推薦, field: featured, pattern: true }
     fields:
@@ -36,7 +35,7 @@ collections:
         label: 狀態
         widget: select
         default: 可日常運用活動
-        options: [總部活動-進行中, 總部活動-籌備中, 可日常運用活動, 歷史文宣(可參考), 其他]
+        options: [可日常運用活動, 歷史文宣(可參考), 其他]
       - { name: featured, label: 設為推薦活動（前台標示⭐）, widget: boolean, default: false, required: false }
       - name: types
         label: 活動類別

@@ -1,15 +1,15 @@
-/* 日十活動庫：前台（唯讀） */
+/* 日十活動資料庫：前台（唯讀） */
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const app = $("#app");
+  const LINE_OA = "@077hqexl"; // 日十 LINE 官方帳號
   const state = { db: null, tab: "all", types: new Set(), goal: "", q: "" };
 
   const TABS = [
     { id: "all", name: "全部" },
     { id: "featured", name: "⭐ 推薦活動", fn: (e) => e.featured || e.types.includes("推薦") },
     { id: "daily", name: "常駐活動", fn: (e) => e.status === "可日常運用活動" },
-    { id: "hq", name: "總部活動", fn: (e) => e.status.startsWith("總部活動") },
     { id: "history", name: "歷史文宣", fn: (e) => e.status === "歷史文宣(可參考)" },
   ];
 
@@ -19,7 +19,7 @@
 
   async function load() {
     state.db = await (await fetch("/data.json", { cache: "no-cache" })).json();
-    state.db.events.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+    state.db.events.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")) || (a.order ?? 0) - (b.order ?? 0));
     route();
   }
 
@@ -54,7 +54,7 @@
   }
 
   function renderList() {
-    document.title = "日十活動庫｜加盟主活動參考";
+    document.title = "日十活動資料庫｜加盟主活動參考";
     const db = state.db;
     const list = filtered();
     const active = state.types.size || state.goal || state.q;
@@ -75,7 +75,7 @@
   function renderDetail(id) {
     const e = state.db.events.find((x) => x.id === id);
     if (!e) { history.replaceState(null, "", "/"); return renderList(); }
-    document.title = `${e.title}｜日十活動庫`;
+    document.title = `${e.title}｜日十活動資料庫`;
     const catalog = state.db.catalog;
     const mats = (e.materials || []).map((n) => catalog.find((c) => c.name === n) || { name: n, price: 0 });
     const steps = lines(e.steps);
@@ -107,7 +107,7 @@
       <button class="btn btn-ghost" data-copy>複製連結</button>
       <a class="btn btn-line" data-line target="_blank" rel="noopener">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.5-1.6 2-3.2 2-4.8C22 6.6 17.5 3 12 3z"/></svg>
-        分享到 LINE</a>
+        傳到日十 LINE</a>
     </div></div>`;
 
     const qtys = mats.map(() => 1), on = mats.map(() => false);
@@ -115,8 +115,8 @@
       const t = mats.reduce((s, m, i) => s + (on[i] ? m.price * qtys[i] : 0), 0);
       const tot = $("#total"); if (tot) tot.textContent = "$" + t.toLocaleString();
       const pick = mats.map((m, i) => (on[i] ? `・${m.name} x${qtys[i]}` : "")).filter(Boolean);
-      const text = `【日十活動參考】${e.title}\n${pick.length ? "文宣：\n" + pick.join("\n") + `\n預估 $${t.toLocaleString()}\n` : ""}${location.origin}/?e=${encodeURIComponent(e.id)}`;
-      $("[data-line]").href = "https://line.me/R/share?text=" + encodeURIComponent(text);
+      const text = `【加盟主活動詢問】${e.title}\n${pick.length ? "文宣：\n" + pick.join("\n") + `\n預估 $${t.toLocaleString()}\n` : ""}${location.origin}/?e=${encodeURIComponent(e.id)}`;
+      $("[data-line]").href = "https://line.me/R/oaMessage/" + encodeURIComponent(LINE_OA) + "/?" + encodeURIComponent(text);
     };
     $("#mats")?.addEventListener("click", (ev) => {
       const row = ev.target.closest(".mat"); if (!row) return;
