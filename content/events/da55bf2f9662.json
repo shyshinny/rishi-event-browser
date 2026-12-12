@@ -1,0 +1,35 @@
+{
+  "title": "無限續杯",
+  "status": "可日常運用活動",
+  "featured": false,
+  "order": 18,
+  "types": [
+    "特約",
+    "線下"
+  ],
+  "goals": [
+    "提升來客數"
+  ],
+  "date": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A1一般海報紙",
+    "A6 桌上立牌(2張一組)",
+    "150x60 關東煮旗布(不含架)",
+    "150x60 人形立牌(珍珠版)",
+    "160x60 X展示架布(不含架)"
+  ],
+  "images": [
+    {
+      "url": "/uploads/無限續杯_工作區域-1.jpg",
+      "caption": ""
+    }
+  ],
+  "dateEnd": ""
+}

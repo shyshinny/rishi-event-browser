@@ -1,0 +1,40 @@
+{
+  "title": "食在必點",
+  "status": "可日常運用活動",
+  "featured": true,
+  "order": 21,
+  "types": [
+    "推薦",
+    "線下"
+  ],
+  "goals": [
+    "推新品／單品"
+  ],
+  "date": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙",
+    "帆布條",
+    "150x60 人形立牌(珍珠版)",
+    "160x60 X展示架布(不含架)",
+    "150x60 關東煮旗布(不含架)"
+  ],
+  "images": [
+    {
+      "url": "/uploads/食在必行A4.jpg",
+      "caption": ""
+    },
+    {
+      "url": "/uploads/食在必點.jpg",
+      "caption": ""
+    }
+  ],
+  "dateEnd": ""
+}

@@ -1,0 +1,103 @@
+# Decap CMS 後台設定
+backend:
+  name: git-gateway
+  branch: main
+
+locale: zh_Hant
+site_url: /
+display_url: /
+logo_url: /assets/logo.svg
+
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: events
+    label: 活動
+    label_singular: 活動
+    folder: content/events
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{year}}{{month}}{{day}}-{{hour}}{{minute}}{{second}}"
+    summary: "{{title}}　｜　{{status}}"
+    sortable_fields: [title, status, date, order]
+    view_filters:
+      - { label: 常駐可用, field: status, pattern: 可日常運用活動 }
+      - { label: 總部活動, field: status, pattern: 總部活動 }
+      - { label: 歷史文宣, field: status, pattern: 歷史文宣 }
+      - { label: 推薦, field: featured, pattern: true }
+    fields:
+      - { name: title, label: 活動名稱, widget: string }
+      - name: status
+        label: 狀態
+        widget: select
+        default: 可日常運用活動
+        options: [總部活動-進行中, 總部活動-籌備中, 可日常運用活動, 歷史文宣(可參考), 其他]
+      - { name: featured, label: 設為推薦活動（前台標示⭐）, widget: boolean, default: false, required: false }
+      - name: types
+        label: 活動類別
+        widget: select
+        multiple: true
+        required: false
+        options: [常態, 推薦, 早鳥, 單品, 成品, 節慶, 季節性, 特約, 線上, 線下, LINE@, 其他]
+      - name: goals
+        label: 活動目的（加盟主用「我想要…」篩選）
+        widget: select
+        multiple: true
+        required: false
+        options: [提升來客數, 推新品／單品, 早餐時段衝量, 會員／LINE@ 募集, 節慶話題, 公益形象, 店內告示]
+      - name: images
+        label: 文宣預覽圖（第一張為封面，可拖曳排序）
+        widget: list
+        required: false
+        summary: "{{caption}}"
+        fields:
+          - { name: url, label: 圖片, widget: image, choose_url: false }
+          - { name: caption, label: 圖片說明, widget: string, required: false }
+      - { name: summary, label: 活動說明, widget: text, required: false }
+      - { name: audience, label: 適合目標客群, widget: text, required: false }
+      - { name: steps, label: 執行做法（一行一個步驟）, widget: text, required: false }
+      - name: materials
+        label: 可選文宣（價格在「設定 › 文宣價目表」修改）
+        widget: relation
+        collection: settings
+        file: catalog
+        search_fields: ["items.*.name"]
+        value_field: "items.*.name"
+        display_fields: ["items.*.name"]
+        multiple: true
+        required: false
+        options_length: 50
+      - { name: notes, label: 備註, widget: text, required: false }
+      - { name: date, label: 開始日期, widget: datetime, time_format: false, format: YYYY-MM-DD, date_format: YYYY-MM-DD, required: false, default: "" }
+      - { name: dateEnd, label: 結束日期, widget: datetime, time_format: false, format: YYYY-MM-DD, date_format: YYYY-MM-DD, required: false, default: "" }
+      - { name: period, label: 活動時段／區間, widget: string, required: false, hint: 例：平日 9 點前 }
+      - { name: contact, label: 聯繫窗口, widget: string, required: false }
+      - { name: order, label: 排序（數字越小越前面）, widget: number, value_type: int, required: false, default: 100 }
+
+  - name: settings
+    label: 設定
+    editor: { preview: false }
+    files:
+      - name: catalog
+        label: 文宣價目表
+        file: content/settings/catalog.json
+        format: json
+        fields:
+          - name: items
+            label: 文宣項目
+            widget: list
+            summary: "{{name}}　${{price}}"
+            fields:
+              - { name: name, label: 名稱, widget: string }
+              - { name: price, label: 單價, widget: number, value_type: int }
+      - name: options
+        label: 前台篩選按鈕
+        file: content/settings/options.json
+        format: json
+        fields:
+          - { name: types, label: 活動類別按鈕順序, widget: list, hint: 新增類別時，也請告訴工程人員更新後台選項 }
+          - { name: goals, label: 「我想要…」目的按鈕順序, widget: list }
+          - { name: statuses, label: 狀態, widget: list }

@@ -1,0 +1,40 @@
+{
+  "title": "LINE＠好友募集中",
+  "status": "可日常運用活動",
+  "featured": true,
+  "order": 23,
+  "types": [
+    "常態",
+    "LINE@"
+  ],
+  "goals": [
+    "會員／LINE@ 募集"
+  ],
+  "date": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙",
+    "帆布條",
+    "150x60 人形立牌(珍珠版)",
+    "160x60 X展示架布(不含架)",
+    "150x60 關東煮旗布(不含架)"
+  ],
+  "images": [
+    {
+      "url": "/uploads/好友募集中-勝學_A4印刷-_工作區域-1.jpg",
+      "caption": ""
+    },
+    {
+      "url": "/uploads/好友募集中-羅東_A4印刷-_工作區域-1.jpg",
+      "caption": ""
+    }
+  ],
+  "dateEnd": ""
+}

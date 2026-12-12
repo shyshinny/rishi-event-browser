@@ -1,0 +1,35 @@
+{
+  "title": "日十明信片",
+  "status": "歷史文宣(可參考)",
+  "featured": false,
+  "order": 200,
+  "types": [
+    "其他"
+  ],
+  "goals": [
+    "節慶話題"
+  ],
+  "date": "",
+  "dateEnd": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/明信片4_工作區域-1.jpg",
+      "caption": ""
+    },
+    {
+      "url": "/uploads/明信片5_工作區域-1.jpg",
+      "caption": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "用餐須知",
+  "status": "其他",
+  "featured": false,
+  "order": 200,
+  "types": [
+    "其他"
+  ],
+  "goals": [
+    "店內告示"
+  ],
+  "date": "",
+  "dateEnd": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/用餐須知_工作區域-1.jpg",
+      "caption": ""
+    },
+    {
+      "url": "/uploads/用餐注意_工作區域-1.jpg",
+      "caption": ""
+    }
+  ]
+}

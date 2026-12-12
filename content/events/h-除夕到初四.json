@@ -1,0 +1,44 @@
+{
+  "title": "過年休假公告",
+  "status": "可日常運用活動",
+  "featured": false,
+  "order": 200,
+  "types": [
+    "節慶",
+    "其他"
+  ],
+  "goals": [
+    "店內告示"
+  ],
+  "date": "",
+  "dateEnd": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/除夕到初四.jpg",
+      "caption": "2026 版"
+    },
+    {
+      "url": "/uploads/鳳山店_工作區域-1.jpg",
+      "caption": ""
+    },
+    {
+      "url": "/uploads/怡平店_工作區域-1.jpg",
+      "caption": ""
+    },
+    {
+      "url": "/uploads/過年公告_工作區域-1.jpg",
+      "caption": ""
+    }
+  ]
+}

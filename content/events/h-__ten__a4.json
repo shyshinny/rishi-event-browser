@@ -1,0 +1,33 @@
+{
+  "title": "日十十週年活動",
+  "status": "總部活動-進行中",
+  "featured": false,
+  "order": 200,
+  "types": [
+    "節慶",
+    "線下"
+  ],
+  "goals": [
+    "節慶話題",
+    "提升來客數"
+  ],
+  "date": "2026-07-20",
+  "dateEnd": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/__TEN__A4.jpg",
+      "caption": ""
+    }
+  ]
+}

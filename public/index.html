@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>日十活動庫｜加盟主活動參考</title>
+<meta name="description" content="日十加盟主專用：歷史活動、常駐活動、推薦活動與文宣報價一次看。">
+<meta property="og:title" content="日十活動庫｜加盟主活動參考">
+<meta property="og:description" content="歷史活動、常駐活動、推薦活動與文宣報價一次看。">
+<meta name="theme-color" content="#faf7f3">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" data-home><i>日</i>活動庫</a>
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="搜尋活動名稱、說明…" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="app"></main>
+<div class="toast" id="toast"></div>
+<div class="lb" id="lb"><img alt=""></div>
+
+<script src="/assets/app.js"></script>
+<script>
+  // 後台邀請信／重設密碼連結會帶 token 回到首頁，這裡負責轉去後台
+  if (/(invite|recovery|confirmation)_token|access_token/.test(location.hash)) {
+    var s = document.createElement("script");
+    s.src = "https://identity.netlify.com/v1/netlify-identity-widget.js";
+    s.onload = function () { netlifyIdentity.on("login", function () { location.href = "/admin/"; }); };
+    document.head.appendChild(s);
+  }
+</script>
+</body>
+</html>

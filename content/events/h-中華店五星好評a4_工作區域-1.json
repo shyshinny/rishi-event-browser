@@ -1,0 +1,32 @@
+{
+  "title": "五星好評送好禮",
+  "status": "歷史文宣(可參考)",
+  "featured": false,
+  "order": 200,
+  "types": [
+    "線上",
+    "線下"
+  ],
+  "goals": [
+    "提升來客數"
+  ],
+  "date": "",
+  "dateEnd": "",
+  "period": "",
+  "summary": "原為中華店活動，可套用至各門市 Google 評論。",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/中華店五星好評A4_工作區域-1.jpg",
+      "caption": ""
+    }
+  ]
+}

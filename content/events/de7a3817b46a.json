@@ -1,0 +1,36 @@
+{
+  "title": "日十飲品推薦",
+  "status": "可日常運用活動",
+  "featured": false,
+  "order": 5,
+  "types": [
+    "常態",
+    "推薦"
+  ],
+  "goals": [
+    "推新品／單品"
+  ],
+  "date": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/日十飲品推薦.jpg",
+      "caption": ""
+    },
+    {
+      "url": "/uploads/飲品告示牌_工作區域-1.jpg",
+      "caption": "飲品告示牌"
+    }
+  ],
+  "dateEnd": ""
+}

@@ -1,0 +1,32 @@
+{
+  "title": "1元早點",
+  "status": "可日常運用活動",
+  "featured": false,
+  "order": 2,
+  "types": [
+    "成品"
+  ],
+  "goals": [
+    "早餐時段衝量"
+  ],
+  "date": "",
+  "period": "",
+  "summary": "早上販售成品的優惠活動",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "160x60 X展示架布(不含架)",
+    "150x60 關東煮旗布(不含架)"
+  ],
+  "images": [
+    {
+      "url": "/uploads/210917_1元早餐_A4_工作區域-1.jpg",
+      "caption": ""
+    }
+  ],
+  "dateEnd": ""
+}

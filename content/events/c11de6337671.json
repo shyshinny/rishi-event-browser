@@ -1,0 +1,32 @@
+{
+  "title": "勞動節",
+  "status": "歷史文宣(可參考)",
+  "featured": false,
+  "order": 20,
+  "types": [
+    "節慶",
+    "線下"
+  ],
+  "goals": [
+    "節慶話題"
+  ],
+  "date": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/勞動節.jpg",
+      "caption": ""
+    }
+  ],
+  "dateEnd": ""
+}

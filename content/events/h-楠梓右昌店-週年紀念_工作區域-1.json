@@ -1,0 +1,36 @@
+{
+  "title": "門市週年紀念",
+  "status": "歷史文宣(可參考)",
+  "featured": false,
+  "order": 200,
+  "types": [
+    "節慶",
+    "線下"
+  ],
+  "goals": [
+    "節慶話題"
+  ],
+  "date": "",
+  "dateEnd": "",
+  "period": "",
+  "summary": "原為楠梓右昌店週年紀念，可替換店名使用。",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/楠梓右昌店-週年紀念_工作區域-1.jpg",
+      "caption": ""
+    },
+    {
+      "url": "/uploads/楠梓右昌店-週年紀念60X150.jpg",
+      "caption": ""
+    }
+  ]
+}

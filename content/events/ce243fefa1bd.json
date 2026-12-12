@@ -1,0 +1,35 @@
+{
+  "title": "日十Togo 輕食",
+  "status": "歷史文宣(可參考)",
+  "featured": false,
+  "order": 12,
+  "types": [
+    "季節性",
+    "推薦",
+    "單品",
+    "線上",
+    "線下"
+  ],
+  "goals": [
+    "推新品／單品",
+    "提升來客數"
+  ],
+  "date": "",
+  "period": "",
+  "summary": "沙拉及售價依時間修改當版菜單內容、時價",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)"
+  ],
+  "images": [
+    {
+      "url": "/uploads/日十TOGO_工作區域-1.jpg",
+      "caption": ""
+    }
+  ],
+  "dateEnd": ""
+}

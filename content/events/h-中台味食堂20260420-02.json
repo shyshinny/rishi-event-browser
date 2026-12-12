@@ -1,0 +1,35 @@
+{
+  "title": "桑一夏",
+  "status": "歷史文宣(可參考)",
+  "featured": false,
+  "order": 200,
+  "types": [
+    "季節性"
+  ],
+  "goals": [
+    "推新品／單品"
+  ],
+  "date": "",
+  "dateEnd": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/中台味食堂20260420-02.jpg",
+      "caption": ""
+    },
+    {
+      "url": "/uploads/網頁封面800.jpg",
+      "caption": ""
+    }
+  ]
+}

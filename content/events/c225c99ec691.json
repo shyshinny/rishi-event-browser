@@ -1,0 +1,32 @@
+{
+  "title": "早餐得來速",
+  "status": "可日常運用活動",
+  "featured": false,
+  "order": 7,
+  "types": [
+    "成品"
+  ],
+  "goals": [
+    "早餐時段衝量"
+  ],
+  "date": "",
+  "period": "",
+  "summary": "平日9點前限定。早餐快取曝光文宣。",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A1一般海報紙",
+    "A6 桌上立牌(2張一組)",
+    "帆布條"
+  ],
+  "images": [
+    {
+      "url": "/uploads/早餐得來速A4_工作區域-1.jpg",
+      "caption": ""
+    }
+  ],
+  "dateEnd": ""
+}

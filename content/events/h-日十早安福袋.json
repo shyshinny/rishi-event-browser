@@ -1,0 +1,31 @@
+{
+  "title": "早安福袋",
+  "status": "歷史文宣(可參考)",
+  "featured": false,
+  "order": 200,
+  "types": [
+    "成品"
+  ],
+  "goals": [
+    "早餐時段衝量"
+  ],
+  "date": "",
+  "dateEnd": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/日十早安福袋.jpg",
+      "caption": ""
+    }
+  ]
+}

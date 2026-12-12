@@ -1,0 +1,33 @@
+{
+  "title": "蛋沙拉系列",
+  "status": "可日常運用活動",
+  "featured": false,
+  "order": 19,
+  "types": [
+    "常態",
+    "推薦",
+    "單品"
+  ],
+  "goals": [
+    "推新品／單品"
+  ],
+  "date": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/蛋沙拉系列_工作區域-1.jpg",
+      "caption": ""
+    }
+  ],
+  "dateEnd": ""
+}

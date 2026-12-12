@@ -1,0 +1,37 @@
+{
+  "title": "門市週年慶",
+  "status": "歷史文宣(可參考)",
+  "featured": false,
+  "order": 200,
+  "types": [
+    "節慶",
+    "線下"
+  ],
+  "goals": [
+    "節慶話題",
+    "提升來客數"
+  ],
+  "date": "",
+  "dateEnd": "",
+  "period": "",
+  "summary": "原為仁德店週年慶文宣，可替換店名使用。",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/仁德店週年慶-外框-_工作區域-1拷貝.jpg",
+      "caption": ""
+    },
+    {
+      "url": "/uploads/250612_豐原南陽店_歡慶週年-A4印刷-_工作區域-1.jpg",
+      "caption": ""
+    }
+  ]
+}

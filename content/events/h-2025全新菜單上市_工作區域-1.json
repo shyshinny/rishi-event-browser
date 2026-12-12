@@ -1,0 +1,35 @@
+{
+  "title": "全新菜單上市",
+  "status": "歷史文宣(可參考)",
+  "featured": false,
+  "order": 200,
+  "types": [
+    "推薦"
+  ],
+  "goals": [
+    "推新品／單品"
+  ],
+  "date": "",
+  "dateEnd": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/2025全新菜單上市_工作區域-1.jpg",
+      "caption": "2025 版"
+    },
+    {
+      "url": "/uploads/全新菜單出刊_工作區域-1.jpg",
+      "caption": ""
+    }
+  ]
+}

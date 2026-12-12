@@ -1,0 +1,32 @@
+{
+  "title": "振興券活動",
+  "status": "歷史文宣(可參考)",
+  "featured": false,
+  "order": 200,
+  "types": [
+    "節慶",
+    "線下"
+  ],
+  "goals": [
+    "提升來客數"
+  ],
+  "date": "",
+  "dateEnd": "",
+  "period": "",
+  "summary": "",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "A4 文宣",
+    "A6 桌上立牌(2張一組)",
+    "A1一般海報紙"
+  ],
+  "images": [
+    {
+      "url": "/uploads/振興券500元內可找零_工作區域-1.jpg",
+      "caption": ""
+    }
+  ]
+}

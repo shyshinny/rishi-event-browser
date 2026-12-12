@@ -1,0 +1,35 @@
+{
+  "title": "日十回饋列車",
+  "status": "總部活動-進行中",
+  "featured": false,
+  "order": 1,
+  "types": [
+    "線下"
+  ],
+  "goals": [
+    "公益形象"
+  ],
+  "date": "",
+  "period": "",
+  "summary": "線下公益活動，店外出走。",
+  "audience": "",
+  "steps": "",
+  "notes": "",
+  "contact": "",
+  "materials": [
+    "帆布條",
+    "160x60 X展示架布(不含架)",
+    "150x60 關東煮旗布(不含架)"
+  ],
+  "images": [
+    {
+      "url": "/uploads/日十回饋列車180x60.jpg",
+      "caption": ""
+    },
+    {
+      "url": "/uploads/日十回饋列車60x150.jpg",
+      "caption": ""
+    }
+  ],
+  "dateEnd": ""
+}
